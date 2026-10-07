@@ -2,7 +2,7 @@
 // Stratégie : réseau d'abord (toujours la version la plus fraîche si
 // connecté), avec le cache comme secours hors-ligne uniquement.
 
-const CACHE_NAME = 'chantiers-btp-v20260914';
+const CACHE_NAME = 'chantiers-btp-v20261007';
 const URLS = [
   './',
   './index.html',

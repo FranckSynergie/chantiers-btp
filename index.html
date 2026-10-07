@@ -159,7 +159,7 @@
     clearBtn.style.display = t ? 'block' : 'none';
 
     if (!t) {
-      stats.textContent = `les 810 chantiers — tapez pour filtrer`;
+      stats.textContent = `les ${DB.length} chantiers — tapez pour filtrer`;
       results.innerHTML = '';
       return;
     }
